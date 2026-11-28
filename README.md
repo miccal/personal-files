@@ -138,7 +138,7 @@ gpgconf --kill gpg-agent; gpgconf --launch gpg-agent
 ### Ipe
 Create configuration file:
 ```bash
-cd ~/.ipe; touch ipe.conf; textedit ipe.conf
+cd ~/Library/Ipe; touch ipe.conf; textedit ipe.conf
 ```
 Add the following line:
 ```bash
