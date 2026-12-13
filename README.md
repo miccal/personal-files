@@ -37,13 +37,13 @@ brew install m-little-snitch
 
 cd "$(brew --caskroom)"; rm -r m-little-snitch; cd
 
-brew install bash curl git pass pinentry-mac vim m-dropbox m-keepingyouawake m-pearcleaner m-rectangle-pro
+brew install bash curl git pass pinentry-mac vim m-dropbox m-keepingyouawake m-mole m-rectangle-pro
 
 cd "$(brew --caskroom)"; rm -r m-dropbox; cd
 
 brew install m-mactex
 
-brew install aspell gnuplot jupyterlab mas pdftoipe pwgen rsync rust transmission-cli m-annotate m-apparency m-batt m-copilot m-etrecheckpro m-free-ruler m-google-chrome m-ipe m-launchcontrol m-libreoffice m-mathpix-snipping-tool m-microsoft-outlook m-microsoft-teams m-mole m-mpv m-obs m-omnidisksweeper m-pake m-processspy m-proxyman m-sagemath m-sentinel m-setshot m-suspicious-package m-tex-live-utility m-texshop m-textbuddy m-tikz-editor m-tor-browser m-tuna m-z-library m-zoomus
+brew install aspell gnuplot jupyterlab mas pdftoipe pwgen rsync rust transmission-cli m-annotate m-apparency m-batt m-copilot m-etrecheckpro m-free-ruler m-google-chrome m-ipe m-launchcontrol m-libreoffice m-mathpix-snipping-tool m-microsoft-outlook m-microsoft-teams m-mpv m-obs m-omnidisksweeper m-pake m-processspy m-proxyman m-sagemath m-suspicious-package m-tex-live-utility m-texshop m-textbuddy m-tikz-editor m-tor-browser m-tuna m-z-library m-zoomus
 ```
 ### Homebrew maintenance
 ```bash
